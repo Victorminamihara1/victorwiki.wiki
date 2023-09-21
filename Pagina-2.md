@@ -41,7 +41,9 @@ Implementação da tela de login.
 
 O software que a hipotech esta desenvolvendo é o NutriHipo, ele conta com tela de login e cadastro e funções que ajudam no gerenciamento da hidroponia.
 
-Linguagem do Aplicativo: html, css, java
+Linguagem do Aplicativo: css, java e entre outras.
+
+Linguagens em potencial: Html ....
 
 # Informações de Contato
 
