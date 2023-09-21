@@ -15,15 +15,16 @@
 
 # Problemas 
 
+Detecção de deficiências de nutrientes: O fornecimento correto de nutrientes é essencial na hidroponia. Os agricultores precisam monitorar e ajustar constantemente a solução de nutrientes para garantir que as plantas recebam os elementos necessários para um crescimento saudável.
 
- Quais são os problemas que nós iremos resolver:
-Desequilíbrio de nutrientes: Manter o equilíbrio correto de nutrientes na solução nutritiva é crucial para o crescimento saudável das plantas. Um desequilíbrio pode levar a deficiências ou toxicidade de nutrientes.
 
-Problemas com pH: O pH da solução nutritiva deve ser monitorado e ajustado regularmente. Valores de pH inadequados podem afetar a absorção de nutrientes pelas plantas.
+Desequilíbrios de pH: Manter o pH correto na solução de nutrientes é essencial. O pH muito alto (alcalino) ou muito baixo (ácido) pode prejudicar a absorção de nutrientes pelas plantas, levando a deficiências nutricionais e problemas de crescimento.
 
-Falhas no sistema de água: Qualquer falha no sistema de água, como vazamentos ou interrupções no fornecimento de água ou nutrientes, pode afetar negativamente as plantas.
+Redução de perdas: Ao identificar problemas precocemente, como desequilíbrios de nutrientes ou variações extremas de temperatura, o software pode ajudar a evitar perdas significativas de colheita.
 
-Problemas de temperatura: Temperaturas inadequadas, seja muito quente ou muito frio, podem afetar o crescimento das plantas. É importante manter a temperatura adequada para o tipo de planta que está sendo cultivada.
+Otimização do uso de recursos: A má gestão  no uso de água e energia, os recursos não são aproveitados de maneira eficiente.
+
+Tomada de decisões informadas: A falta de dados sobre a estufa e da plantação e podem acarretar que os produtores tomem má decisões no gerenciamento de suas operações de hidroponia, podendo prejudicar a produtividade.
 
 # Histórico de Alterações 
 
