@@ -1,4 +1,4 @@
-![](https://media.tenor.com/ZOUmAlap8joAAAAd/creepy-bunny.gif)
+
 # Bem-Vindo ao projeto da hipotech
 
 ![https://media.tenor.com/pQf6_ENTlAQAAAAd/pablo-ulw.gif](https://media.tenor.com/pQf6_ENTlAQAAAAd/pablo-ulw.gif);
@@ -13,6 +13,9 @@
 # Problemas 
 
  Quais são os problemas que nós iremos resolver:
+Desequilíbrio de nutrientes: Manter o equilíbrio correto de nutrientes na solução nutritiva é crucial para o crescimento saudável das plantas. Um desequilíbrio pode levar a deficiências ou toxicidade de nutrientes.
+
+Problemas com pH: O pH da solução nutritiva deve ser monitorado e ajustado regularmente. Valores de pH inadequados podem afetar a absorção de nutrientes pelas plantas.
 
 
 # APIs
