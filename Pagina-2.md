@@ -37,8 +37,11 @@ Adicionada novas telas.
 
 Implementação da tela de login.
 
-# Padrões de Codificação 
-html, css, java
+# Desenvolvimento do Aplicativo
+
+O software que a hipotech esta desenvolvendo é o NutriHipo, ele conta com tela de login e cadastro e funções que ajudam no gerenciamento da hidroponia.
+
+Linguagem do Aplicativo: html, css, java
 
 # Informações de Contato
 
