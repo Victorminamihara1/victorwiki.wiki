@@ -1,5 +1,5 @@
 
-# Bem-Vindo ao projeto da hipotech
+# Bem-Vindo ao tópico de informações hipotech
 
 ![https://media.tenor.com/pQf6_ENTlAQAAAAd/pablo-ulw.gif](https://media.tenor.com/pQf6_ENTlAQAAAAd/pablo-ulw.gif);
 
