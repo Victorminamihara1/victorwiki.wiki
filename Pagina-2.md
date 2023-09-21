@@ -5,7 +5,7 @@
 
 ***
 
-# Documento Geral
+# Luto
 
 
 ![sada](https://i.pinimg.com/550x/a3/99/32/a39932617e2d263c1695a3fcdcbca33f.jpg)
@@ -13,7 +13,7 @@
 
 É importante lembrar que a hidroponia requer um certo nível de conhecimento e monitoramento constante. Problemas podem surgir, mas com cuidado adequado e ajustes quando necessário, muitos desses desafios podem ser superados para obter colheitas bem-sucedidas.
 
-# Problemas 
+# Problemas da lavoura
 
 Detecção de deficiências de nutrientes: O fornecimento correto de nutrientes é essencial na hidroponia. Os agricultores precisam monitorar e ajustar constantemente a solução de nutrientes para garantir que as plantas recebam os elementos necessários para um crescimento saudável.
 
@@ -37,10 +37,7 @@ Implementação da tela de login.
 # Padrões de Codificação 
 html, css, java
 
-
 # Informações de Contato
-
-
 
 * Email:minamihara@edu.unifil.br
 
