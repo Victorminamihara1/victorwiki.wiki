@@ -36,8 +36,6 @@ Implementação da tela de login.
 # Padrões de Codificação 
 html, css, java
 
-# Biografia 
-
 
 # Informações de Contato
 
