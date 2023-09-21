@@ -29,9 +29,12 @@ Problemas de temperatura: Temperaturas inadequadas, seja muito quente ou muito f
 # APIs
 
 # Histórico de Alterações 
-Adicionadas imagens;
-Adicionada novas telas;
-Implementação da tela de login;
+
+Adicionadas imagens.
+
+Adicionada novas telas.
+
+Implementação da tela de login.
 
 # Padrões de Codificação 
 html, css, java
