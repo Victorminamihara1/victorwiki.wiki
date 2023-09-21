@@ -3,7 +3,7 @@
 
 ### Essa pagina é para os colabores que quererem adicionar informações pertinentes para agregar nos projeto da hipotech.
 
-![https://media.tenor.com/pQf6_ENTlAQAAAAd/pablo-ulw.gif](https://media.tenor.com/pQf6_ENTlAQAAAAd/pablo-ulw.gif);
+![](https://plataformahidroponia.com/wp-content/uploads/2022/02/Hidroponia-2022.jpg)
 
 ***
 
