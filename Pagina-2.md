@@ -1,6 +1,8 @@
 
 # Bem-Vindo ao tópico de informações hipotech
 
+### Essa pagina é para os colabores que quererem adicionar informações pertinentes para agregar nos projeto da hipotech.
+
 ![https://media.tenor.com/pQf6_ENTlAQAAAAd/pablo-ulw.gif](https://media.tenor.com/pQf6_ENTlAQAAAAd/pablo-ulw.gif);
 
 ***
