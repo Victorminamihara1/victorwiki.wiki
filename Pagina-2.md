@@ -17,6 +17,10 @@ Desequilíbrio de nutrientes: Manter o equilíbrio correto de nutrientes na solu
 
 Problemas com pH: O pH da solução nutritiva deve ser monitorado e ajustado regularmente. Valores de pH inadequados podem afetar a absorção de nutrientes pelas plantas.
 
+Falhas no sistema de água: Qualquer falha no sistema de água, como vazamentos ou interrupções no fornecimento de água ou nutrientes, pode afetar negativamente as plantas.
+
+Problemas de temperatura: Temperaturas inadequadas, seja muito quente ou muito frio, podem afetar o crescimento das plantas. É importante manter a temperatura adequada para o tipo de planta que está sendo cultivada.
+
 
 # APIs
 
