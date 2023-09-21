@@ -6,12 +6,15 @@
 ***
 
 # Documento Geral
-É importante lembrar que a hidroponia requer um certo nível de conhecimento e monitoramento constante. Problemas podem surgir, mas com cuidado adequado e ajustes quando necessário, muitos desses desafios podem ser superados para obter colheitas bem-sucedidas.
+
 
 ![](https://media.tenor.com/ZOUmAlap8joAAAAd/creepy-bunny.gif)
 # Visão Geral do Projeto
 
+É importante lembrar que a hidroponia requer um certo nível de conhecimento e monitoramento constante. Problemas podem surgir, mas com cuidado adequado e ajustes quando necessário, muitos desses desafios podem ser superados para obter colheitas bem-sucedidas.
+
 # Problemas 
+
 
  Quais são os problemas que nós iremos resolver:
 Desequilíbrio de nutrientes: Manter o equilíbrio correto de nutrientes na solução nutritiva é crucial para o crescimento saudável das plantas. Um desequilíbrio pode levar a deficiências ou toxicidade de nutrientes.
