@@ -38,3 +38,4 @@ Problemas de temperatura: Temperaturas inadequadas, seja muito quente ou muito f
 * Email:minamihara@edu.unifil.br
 
 * Youtube:[Top videos do Youtube](https://www.youtube.com/shorts/ObXsp-TCU3c)
+[Video Educativo Sobre o Projeto](https://www.youtube.com/shorts/55AjQRN5R3c)
