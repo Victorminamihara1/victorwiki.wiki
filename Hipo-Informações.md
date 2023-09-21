@@ -9,6 +9,10 @@
 
 # Luto
 
+Importante colaborador do projeto NutriHipo.
+Seu Jaime faleceu aos 72 anos contribuindo
+muito para os serviços da empresa
+
 
 ![sada](https://i.pinimg.com/550x/a3/99/32/a39932617e2d263c1695a3fcdcbca33f.jpg)
 
