@@ -9,7 +9,8 @@
 
 
 ![sada](https://i.pinimg.com/550x/a3/99/32/a39932617e2d263c1695a3fcdcbca33f.jpg)
-# Visão Geral do Projeto
+
+# Notas sobre a Hidroponia
 
 É importante lembrar que a hidroponia requer um certo nível de conhecimento e monitoramento constante. Problemas podem surgir, mas com cuidado adequado e ajustes quando necessário, muitos desses desafios podem ser superados para obter colheitas bem-sucedidas.
 
