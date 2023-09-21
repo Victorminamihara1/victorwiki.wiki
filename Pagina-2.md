@@ -25,9 +25,6 @@ Falhas no sistema de água: Qualquer falha no sistema de água, como vazamentos 
 
 Problemas de temperatura: Temperaturas inadequadas, seja muito quente ou muito frio, podem afetar o crescimento das plantas. É importante manter a temperatura adequada para o tipo de planta que está sendo cultivada.
 
-
-# APIs
-
 # Histórico de Alterações 
 
 Adicionadas imagens.
